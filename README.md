@@ -1,52 +1,94 @@
-<h2 align="left">Merhaba! 👋 I'm Betelhem Hiluf</h2>
-<h5 align="left">
-I'm a passionate Ethiopian Frontend Developer and a 3rd-year Software Engineering student at Debre Berhan University. 🚀
-  
-💻 I am actively involved in the Techtonic Tribe club, where I serve as a Content Creator. 
+ <div align="center">
 
-From a young age, I've been deeply fascinated by coding and tech content, 
+<img src="./betelhem-animated-banner.svg" width="100%" alt="Betelhem Hiluf — Software Engineering Student" />
 
-and I continue to pursue these passions in everything I do.</h5>
+### ✨ Software Engineering Student | AI Enthusiast | Developer
 
-<h5> 🔭 I’m currently working on my portfolio
+*Building, learning, and creating one project at a time.*
 
-- 🌱 I’m currently learning **react**
+[![Portfolio](https://img.shields.io/badge/Portfolio-A77BD1?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-portfolio-vzql.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7040A0?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/betelhem-hiluf-b34214330)
+[![GitHub](https://img.shields.io/badge/GitHub-432064?style=for-the-badge&logo=github&logoColor=white)](https://github.com/betel1221)
 
-- 📫 How to reach me **betelhem453@gmail.com**
-  </h5>
+</div>
+
 ---
+
+## 🌷 About Me
+
+Hello! I'm **Betelhem Hiluf**, a Software Engineering student at Debre Birhan University with a growing interest in artificial intelligence and software development.
+
+I enjoy exploring new technologies, turning ideas into practical applications, and learning through hands-on projects. I'm especially interested in AI-assisted development and creating applications that solve real-world problems.
+
+- 🎓 Studying Software Engineering.
+- 💻 Interested in web development and AI.
+- 🌱 Always learning and improving my skills.
+- 🤝 Enjoy collaborating and sharing knowledge.
+- ✨ Believe that every small project is a chance to grow.
+
+---
+
+## 💜 Featured Projects
+
+### 🌳 KinKeep — Digital Family Heritage
+
+A family-focused platform designed to preserve memories, organize family events, share photos, and maintain family history through a digital family tree.
+
+**Technologies:** React, JavaScript, HTML, CSS, MySQL.
+
+### 🔐 DeepObfusCode
+
+An AI-based source code obfuscation project that explores neural networks and sequence-to-sequence learning to transform source code while preserving its functionality.
+
+**Focus:** Python, RNNs, Deep Learning, Source Code Security.
+
+---
+
+## 🛠️ My Tech Toolbox
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=betel1221&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=betel1221&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false" height="150" alt="Top Languages" />
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-A77BD1?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-7040A0?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-C18B58?style=flat-square&logo=javascript&logoColor=white)
+
+### Web Development
+![HTML5](https://img.shields.io/badge/HTML5-A77BD1?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-7040A0?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-432064?style=flat-square&logo=react&logoColor=white)
+
+### Database & Tools
+![MySQL](https://img.shields.io/badge/MySQL-A77BD1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7040A0?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-432064?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-A77BD1?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-7040A0?style=flat-square&logo=vercel&logoColor=white)
+
 </div>
 
 ---
 
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif" alt="GIF" />
+## 🌱 My Development Journey
 
-### 🚀 Technologies I Use:
+I'm continuously working on improving my programming skills, exploring AI and machine learning concepts, and building projects that challenge me to think creatively.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+I believe in learning by doing, staying curious, and making progress every day.
+
 ---
 
-### 📲 Connect with Me:
+## 📫 Let's Connect!
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/betelhem-hiluf" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/betel645" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Instagram" />
-  </a>
-  <a href="https://t.me/Betel1221" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=229ED9&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Telegram" />
-  </a>
+I'd love to connect with fellow developers, students, and technology enthusiasts.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-432064?style=for-the-badge&logo=github&logoColor=white)](https://github.com/betel1221)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7040A0?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/betelhem-hiluf-b34214330)
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-A77BD1?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-portfolio-vzql.vercel.app)
+
+<br/>
+
+*“Great things are built one little step at a time.”* 🌼
+
 </div>
-
----
-
-<br clear="both">
-
-
